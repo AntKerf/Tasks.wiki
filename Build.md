@@ -14,7 +14,7 @@
 
 ![2](https://i.ibb.co/MV28MkT/Screenshot-36.png)
 
-Жмем Generate, если вы выбрали Have Boost или Have Root появится ошибка, тут необходимо будет ввести пути к библиотекам.
+Жмем Generate, если вы выбрали Have Boost или Have OpenCV появится ошибка, тут необходимо будет ввести пути к библиотекам.
 
 В моем случае для Boost это: "D:\Libraries\Boost\boost_1_73_0_msvc_142_32\include"
 
